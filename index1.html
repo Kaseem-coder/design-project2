@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using Grid</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        :root {
+            --pc: #393f4d;
+            --sc: #FFD700;
+          }
+        body {
+            background-color: var(--pc);
+          }
+        .container{
+            min-height: 1900px;
+            margin: 0px;
+            padding: 0px;
+            display: grid;
+            grid-template-areas: "nav nav nav"
+                                 "img img title"
+                                 "cont cont cont"
+                                 "footer footer log";
+            grid-template-rows: 50px 300px auto 20px;
+        }
+        .item1{
+            grid-area: nav;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            color: var(--sc);
+            font-weight: 800;
+            position: sticky;
+            top: 0px;
+            z-index: 10;
+            border: 2px solid var(--pc);
+            border-radius: 5px;
+            background-color: var(--pc);
+            padding: 20px;
+            
+        }
+        nav ul li {
+            list-style: none;
+            padding: 8px 10px;
+          }
+        ul {
+            display: flex;
+ 
+          }
+        li a{
+            text-decoration: none;
+            color: var(--sc);
+          }
+        li a:hover{
+            cursor: pointer;
+            color:var(--pc);
+            background-color: var(--sc);
+            padding: 9px 15px;
+            border-top-left-radius:15px;
+            border-bottom-right-radius:15px;
+          }
+        .item2{
+            grid-area: img;
+            justify-self: center;
+            align-self: center;
+        }
+        .item3{
+            grid-area: title;
+            justify-self:right;
+            align-self: center;
+            border: 2px solid ;
+            padding: 10px 80px ;
+            margin: auto;
+            border-radius: 65px;
+            border-bottom-right-radius: 0px;
+            border-top-right-radius: 0px;
+            box-shadow: 1px 0px 30px;
+            color: var(--sc);
+            font-weight: 1000;
+            font-size: 22px;
+        }
+        .item4{
+            grid-area: cont;
+            color: var(--sc);
+            margin: 2px 20px;
+        }
+        .item5{
+            grid-area: footer;
+            position: relative;
+            bottom: 6px;
+            color: whitesmoke;
+        }
+        .item6{
+            height: 50px;
+            position: fixed;
+            left :97vw;
+            bottom:4px;
+            position: fixed;
+            right: 15px;
+            bottom: 10px;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item1">
+            <nav>
+                <ul>
+                  <li><a href="https://www.google.co.in/">Home</a></li>
+                  <li><a href="https://www.google.co.in/">Courses</a></li>
+                  <li><a href="https://www.google.co.in/">Tutorial</a></li>
+                  <li><a href="https://www.google.co.in/">Blog</a></li>
+                  <li><a href="https://www.google.co.in/">Notes</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="item item2"><img src="download.jpg" alt="bike1"></div>
+        <div class="item item3">JAWA BOBBER 42</div>
+        <div class="item item4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita architecto ut ducimus dolores placeat officia unde voluptatum atque dolorem neque numquam nihil esse sit sapiente sint, perspiciatis blanditiis eos nisi veritatis laboriosam repudiandae cum quaerat praesentium! Deleniti rerum veniam eveniet esse, debitis vel a veritatis soluta facere, fugiat excepturi dolore porro unde? Dignissimos accusantium explicabo tempora animi maiores iste id quisquam, reiciendis totam rem, minima vero provident neque, voluptatem ratione. Temporibus, natus minus. Dolorem illo omnis ratione perspiciatis ipsa expedita magnam corporis fugiat dolore quia aspernatur excepturi, laborum optio ducimus suscipit quibusdam natus eligendi vel ad. Ipsa excepturi debitis dolorum vel ipsam quam deserunt enim quia, sapiente dicta repudiandae alias temporibus vitae quidem porro nihil modi numquam quibusdam accusantium. Amet, hic quo. Hic molestias totam nobis corporis consectetur suscipit quidem praesentium odit qui, debitis, placeat voluptatum deserunt aperiam inventore asperiores dignissimos similique accusantium? Magni, dolorum reiciendis obcaecati error quibusdam at quasi provident veniam qui! Libero fugit reprehenderit neque id rerum, quis voluptatum soluta vitae vel aut explicabo voluptate nemo. Error deleniti ex molestiae officia dicta quo iste minus adipisci id fuga hic repellendus reprehenderit soluta vitae nihil vel veritatis, ad veniam quibusdam! Dicta ex ducimus, a ipsum exercitationem officiis debitis dolores magni, excepturi harum saepe minima temporibus blanditiis! Cum corporis eum perspiciatis iste beatae porro maxime facere eaque! Enim deserunt quo laborum optio et ratione error assumenda nemo odio nulla, consequuntur cum. Necessitatibus quidem veniam quisquam quibusdam fugiat, rerum ratione vitae corporis dolore nulla doloremque aliquam eaque qui nemo perferendis expedita. Et velit amet, ipsam, perspiciatis aperiam error aspernatur atque autem culpa ratione totam doloribus eius, suscipit eaque saepe inventore asperiores? Deserunt corporis qui id maxime vel veniam eligendi ipsam facere quasi in sunt fugiat, ullam dignissimos unde illum aliquam quo possimus quisquam, ex natus quaerat ipsum tenetur totam iusto! Odio vel quam error nemo. Quibusdam eos tenetur aliquid impedit qui aspernatur facere quos possimus, voluptatum amet atque perspiciatis sequi expedita inventore molestiae accusantium laborum quod, minima nesciunt veritatis? Illum facere doloremque obcaecati! Obcaecati eveniet eius consequatur, eligendi iusto debitis reprehenderit dolorem consectetur necessitatibus ipsa. Porro, accusamus atque! Unde, nihil, laborum eligendi architecto debitis repellendus inventore deserunt iste iusto officiis delectus voluptas alias eum illo doloremque necessitatibus cumque, ipsam odit impedit ratione! Minus quas nobis, ullam autem porro ratione minima, impedit voluptas, beatae provident necessitatibus vel ea temporibus dolore non? In voluptas rem hic repellat voluptatum veniam quia praesentium ducimus dolores ratione provident ullam tempora, minima saepe vel exercitationem aliquam id necessitatibus consequatur quae quasi labore. Id, sint esse modi odio harum ipsam cumque ratione quidem fugiat voluptates perferendis eligendi reprehenderit alias molestiae corrupti architecto. Doloremque quam quia officiis molestias nulla suscipit eveniet minus maxime. Numquam rerum, ex consequuntur iusto, ea aliquid nesciunt ad ratione similique esse quae a consectetur incidunt impedit exercitationem eveniet unde quisquam distinctio accusamus illo tempora. Temporibus ipsam molestias doloremque? Adipisci, quasi? Sequi voluptatibus voluptatum quod delectus, aspernatur commodi, similique ea fugit officia saepe doloribus quia consectetur dolores debitis. Impedit saepe distinctio voluptate quis nihil eos, magni suscipit expedita itaque illum accusamus ex iure, iusto libero mollitia laboriosam voluptas maxime non error amet quam? Quas quidem laboriosam vitae quia? Ab, error, velit quidem illum eveniet incidunt consequatur dignissimos necessitatibus deserunt cumque totam laboriosam sequi nesciunt fugiat vel architecto distinctio, delectus repudiandae ad quaerat. Perferendis deleniti minima in nam eveniet quasi inventore nemo, odit dignissimos iste tempore placeat illo dicta? Dolores, repellat cum! Accusamus, nulla quo? Perferendis officiis voluptate maxime. Expedita odio nihil quos eaque nulla fugit velit ipsa mollitia deserunt debitis doloremque voluptates, sit aperiam minima sapiente dolorem? Quaerat eius laborum labore officia, praesentium provident modi tenetur aspernatur eos beatae minima. Fugiat neque vitae sint dolorum officiis eveniet in unde molestiae, hic quo? Illum impedit velit nemo explicabo, mollitia ab quae quasi eos. Ut esse accusamus dolores repellendus doloremque ipsa ea inventore culpa aperiam eveniet reprehenderit consequatur dolorum veritatis nam vitae excepturi officiis numquam impedit reiciendis, laudantium officia et eum nemo velit. Sunt ut placeat inventore, illo numquam quis odio dolorem, iste reiciendis obcaecati at provident accusantium ullam repellat consectetur nemo repellendus beatae harum mollitia dicta voluptatibus! Omnis, minima optio architecto repellat dolores laudantium laborum minus blanditiis perspiciatis sunt iusto nemo ratione neque voluptates id sapiente quas officiis modi sed odit veritatis provident reprehenderit. Minus ab perspiciatis odio molestias suscipit possimus ipsam consequuntur repellat. Ex doloribus quia reprehenderit culpa odio earum repudiandae. Placeat est exercitationem et molestias ratione vel repellat beatae velit veniam quidem ea expedita mollitia deserunt fuga, accusantium, quas amet ex hic omnis ducimus? Consequatur aliquam modi ad vel fugiat numquam repellendus voluptates labore asperiores exercitationem cum magnam quibusdam nulla velit, temporibus cupiditate voluptatum. Neque, distinctio non iste eum modi similique expedita est repudiandae! Natus enim atque nobis vitae repellendus perspiciatis placeat magni ab recusandae minima aut expedita explicabo omnis commodi asperiores aliquam molestiae nostrum laborum, earum ipsum porro libero. Maxime expedita incidunt velit deleniti qui illum? Similique aliquam quidem fugiat amet sequi illo delectus, accusamus est quibusdam suscipit non maiores consequuntur et cum eveniet in magnam magni. Nesciunt, minus. Nihil ut nam expedita ex nisi possimus ipsa! Consequuntur minus amet harum enim assumenda reprehenderit officia cumque nesciunt voluptatibus. Similique quos tenetur consectetur exercitationem deleniti assumenda nesciunt iste at accusantium corrupti tempora voluptates voluptatem commodi impedit eligendi dolores cumque reprehenderit magni, consequuntur blanditiis. Iste quidem ab est deleniti eaque quam, amet qui adipisci, facere sint et itaque dignissimos quas asperiores perferendis fuga veniam quisquam.</div>
+        <div class="item item5"><footer>Copyright kkpisking . All Rights Reserved</footer></div>
+        <div class="item item6"><img src="download.png" alt="logo"></div>
+    </div>
+    
+</body>
+</html>
